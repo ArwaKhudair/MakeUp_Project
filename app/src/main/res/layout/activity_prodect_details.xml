@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#fae5f9"
+    tools:context=".activities.ProdectDetails">
+    <ImageView
+        android:id="@+id/arrow_prodect"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+      android:layout_marginTop="15dp"
+        android:layout_marginLeft="30dp"
+        android:background="#fae5f9"
+        android:src="@drawable/arrow"
+       />
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="prodect"
+    android:gravity="center"
+    android:textColor="@color/black"
+    android:textSize="25dp"
+    android:textStyle="bold"/>
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:src="@drawable/prodect"
+
+/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BEAUTY OF JOSEON REVIVE EYE SERUM"
+        android:textColor="#DA21ED"
+        android:layout_marginLeft="10dp"
+        android:layout_marginBottom="10dp"
+        android:textSize="25dp"
+
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="$80.00"
+        android:layout_marginLeft="20dp"
+        android:textColor="#BC95BC"
+        android:textSize="20dp"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fights signs of aging "
+       android:textSize="20dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="10dp"
+       android:textColor="@color/black"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="  Nourishes and moisturizes"
+        android:textSize="20dp"
+        android:textColor="@color/black"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lightens and evens skin tone "
+        android:textSize="20dp"
+        android:layout_marginLeft="10dp"
+        android:textColor="@color/black"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Gentle on sensitive skin"
+        android:textSize="20dp"
+        android:textColor="@color/black"
+        android:layout_marginLeft="10dp"
+        />
+    <Button
+        android:id="@+id/buy"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="Buy"
+        android:backgroundTint="#d209b5"
+        android:layout_marginLeft="30dp"
+        android:textColor="#ffffff"
+        android:textSize="12dp"
+        android:textAllCaps="false"
+        android:padding="20dp"
+
+        />
+</LinearLayout>
